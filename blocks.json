@@ -1,0 +1,136 @@
+{
+ "emkayBlocks": 1,
+ "title": "Roll a dice",
+ "author": "emkay-voice",
+ "description": "Rolls a dice – with a block of its own, made in Python.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [
+  {
+   "id": "dice",
+   "name": "roll a dice with",
+   "kind": "value",
+   "inputs": [
+    {
+     "name": "sides",
+     "type": "number"
+    }
+   ],
+   "code": "import random\nreturn random.randint(1, int(sides))",
+   "packages": []
+  }
+ ],
+ "skillId": "ovos-skill-dice-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_when_said",
+     "id": "z88_q*DzwlrT6Q~gl|{k",
+     "x": 30,
+     "y": 30,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "e53VFw2g!RE|4qF36(N^",
+        "data": "{\"da-DK\": \"slå med en terning\", \"en-US\": \"roll a dice\", \"de-DE\": \"würfle\", \"nl-NL\": \"gooi een dobbelsteen\", \"fr-FR\": \"lance un dé\", \"es-ES\": \"tira un dado\", \"it-IT\": \"tira un dado\", \"pt-BR\": \"jogue um dado\", \"pt-PT\": \"lança um dado\", \"ca-ES\": \"tira un dau\", \"gl-ES\": \"tira un dado\", \"eu-ES\": \"bota dadoa\"}",
+        "fields": {
+         "TEXT": "hello"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_sentence",
+          "id": "syCp$HsDYsUNf`%ww+6C",
+          "data": "{\"da-DK\": \"kast terningen\", \"en-US\": \"throw the dice\", \"de-DE\": \"wirf den würfel\", \"nl-NL\": \"gooi de dobbelsteen\", \"fr-FR\": \"jette le dé\", \"es-ES\": \"lanza el dado\", \"it-IT\": \"lancia il dado\", \"pt-BR\": \"lance o dado\", \"pt-PT\": \"atira o dado\", \"ca-ES\": \"llança el dau\", \"gl-ES\": \"lanza o dado\", \"eu-ES\": \"jaurti dadoa\"}",
+          "fields": {
+           "TEXT": "hello"
+          }
+         }
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "variables_set",
+        "id": "IfjAnmF?qHV*0s[b{s@@",
+        "fields": {
+         "VAR": {
+          "id": "v_number"
+         }
+        },
+        "inputs": {
+         "VALUE": {
+          "block": {
+           "type": "emkay_my_dice",
+           "id": "c)IH@h,cb:x-f[%kelhe",
+           "inputs": {
+            "IN_0": {
+             "block": {
+              "type": "math_number",
+              "id": "cgmh5BcyQZ#Wqomt*6Ti",
+              "fields": {
+               "NUM": 6
+              }
+             }
+            }
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_say",
+          "id": "9.@+1avlnqG%iC!4.4U7",
+          "data": "{\"da-DK\": \"Du slog {number}!\", \"en-US\": \"You rolled {number}!\", \"de-DE\": \"Du hast eine {number} gewürfelt!\", \"nl-NL\": \"Je gooide {number}!\", \"fr-FR\": \"Tu as fait {number} !\", \"es-ES\": \"¡Has sacado un {number}!\", \"it-IT\": \"Hai fatto {number}!\", \"pt-BR\": \"Você tirou {number}!\", \"pt-PT\": \"Tiraste {number}!\", \"ca-ES\": \"Has tret un {number}!\", \"gl-ES\": \"Saíuche un {number}!\", \"eu-ES\": \"{number} atera duzu!\"}",
+          "fields": {
+           "TEXT": "Hello!"
+          },
+          "next": {
+           "block": {
+            "type": "emkay_show_text",
+            "id": "3@yD300Xi*HY|zzQb+05",
+            "inputs": {
+             "VALUE": {
+              "block": {
+               "type": "variables_get",
+               "id": "JB8Jad%iqv;k#Vwg=F#~",
+               "fields": {
+                "VAR": {
+                 "id": "v_number"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "variables": [
+   {
+    "name": "number",
+    "id": "v_number"
+   }
+  ]
+ }
+}

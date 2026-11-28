@@ -1,0 +1,7 @@
+{
+  "name": "Roll a dice",
+  "description": "Rolls a dice – with a block of its own, made in Python.",
+  "examples": [
+    "slå med en terning"
+  ]
+}

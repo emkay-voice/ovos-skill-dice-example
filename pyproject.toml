@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-dice-example"
+version = "0.1.0"
+description = "Rolls a dice – with a block of its own, made in Python."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-dice-example.emkay-voice" = "ovos_skill_dice_example:RollADiceSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_dice_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_dice_example = ["locale/**/*"]

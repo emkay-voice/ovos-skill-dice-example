@@ -29,7 +29,8 @@
     }
    ],
    "code": "import random\nreturn random.randint(1, int(sides))",
-   "packages": []
+   "packages": [],
+   "shared": true
   }
  ],
  "skillId": "ovos-skill-dice-example.emkay-voice",

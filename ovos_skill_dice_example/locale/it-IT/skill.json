@@ -3,5 +3,6 @@
   "description": "Rolls a dice – with a block of its own, made in Python.",
   "examples": [
     "tira un dado"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dice-example/main/icon.png"
 }

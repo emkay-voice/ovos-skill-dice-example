@@ -4,5 +4,5 @@
   "examples": [
     "roll a dice"
   ],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dice-example/main/icon.png"
+  "icon": "icon.svg"
 }

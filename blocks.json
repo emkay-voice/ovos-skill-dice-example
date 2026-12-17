@@ -88,21 +88,47 @@
         },
         "next": {
          "block": {
-          "type": "emkay_say",
-          "data": "{\"da-DK\": \"Du slog {number}!\", \"en-US\": \"You rolled {number}!\", \"de-DE\": \"Du hast eine {number} gewürfelt!\", \"nl-NL\": \"Je gooide {number}!\", \"fr-FR\": \"Tu as fait {number} !\", \"es-ES\": \"¡Has sacado un {number}!\", \"it-IT\": \"Hai fatto {number}!\", \"pt-BR\": \"Você tirou {number}!\", \"pt-PT\": \"Tiraste {number}!\", \"ca-ES\": \"Has tret un {number}!\", \"gl-ES\": \"Saíuche un {number}!\", \"eu-ES\": \"{number} atera duzu!\"}",
+          "type": "emkay_face_expression",
           "fields": {
-           "TEXT": "Hello!"
+           "NAME": "surprised"
+          },
+          "inputs": {
+           "SECS": {
+            "shadow": {
+             "type": "math_number",
+             "fields": {
+              "NUM": 1
+             }
+            }
+           }
           },
           "next": {
            "block": {
-            "type": "emkay_show_text",
-            "inputs": {
-             "VALUE": {
-              "block": {
-               "type": "variables_get",
-               "fields": {
-                "VAR": {
-                 "id": "v_number"
+            "type": "emkay_say",
+            "data": "{\"da-DK\": \"Du slog {number}!\", \"en-US\": \"You rolled {number}!\", \"de-DE\": \"Du hast eine {number} gewürfelt!\", \"nl-NL\": \"Je gooide {number}!\", \"fr-FR\": \"Tu as fait {number} !\", \"es-ES\": \"¡Has sacado un {number}!\", \"it-IT\": \"Hai fatto {number}!\", \"pt-BR\": \"Você tirou {number}!\", \"pt-PT\": \"Tiraste {number}!\", \"ca-ES\": \"Has tret un {number}!\", \"gl-ES\": \"Saíuche un {number}!\", \"eu-ES\": \"{number} atera duzu!\"}",
+            "fields": {
+             "TEXT": "Hello!"
+            },
+            "next": {
+             "block": {
+              "type": "emkay_page",
+              "inputs": {
+               "PARTS": {
+                "block": {
+                 "type": "emkay_page_big",
+                 "data": "{\"en-US\": \"🎲 {number}\", \"da-DK\": \"🎲 {number}\", \"de-DE\": \"🎲 {number}\", \"nl-NL\": \"🎲 {number}\", \"fr-FR\": \"🎲 {number}\", \"es-ES\": \"🎲 {number}\", \"it-IT\": \"🎲 {number}\", \"pt-BR\": \"🎲 {number}\", \"pt-PT\": \"🎲 {number}\", \"ca-ES\": \"🎲 {number}\", \"gl-ES\": \"🎲 {number}\", \"eu-ES\": \"🎲 {number}\"}",
+                 "fields": {
+                  "TEXT": "🎲 {number}"
+                 },
+                 "next": {
+                  "block": {
+                   "type": "emkay_page_button",
+                   "data": "{\"da-DK\": \"Slå med en terning\", \"en-US\": \"Roll a dice\", \"de-DE\": \"Würfle\", \"nl-NL\": \"Gooi een dobbelsteen\", \"fr-FR\": \"Lance un dé\", \"es-ES\": \"Tira un dado\", \"it-IT\": \"Tira un dado\", \"pt-BR\": \"Jogue um dado\", \"pt-PT\": \"Lança um dado\", \"ca-ES\": \"Tira un dau\", \"gl-ES\": \"Tira un dado\", \"eu-ES\": \"Bota dadoa\"}",
+                   "fields": {
+                    "TEXT": "Roll a dice"
+                   }
+                  }
+                 }
                 }
                }
               }
